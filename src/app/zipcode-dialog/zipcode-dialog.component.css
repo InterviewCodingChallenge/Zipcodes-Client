@@ -1,0 +1,17 @@
+.dialog-container {
+  padding: 10%;
+}
+
+.dialog-content {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.mat-select-panel {
+    background-color: white;
+}
+
+.mat-option {
+    background-color: white;
+    color: black;
+}

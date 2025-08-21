@@ -1,0 +1,35 @@
+<div class="content-container top50">
+    <h5 class="text-italic" style="text-align: center;">Enter the Zip Code and Restriction Code to check your shipment</h5>
+    <div class="two-column-container centered top50" style="height: 50%; width: 30%;">
+      <div class="column-one">
+        <img src="images/driverPointing2.jpg" style="height: 300px; width: 200px;"> 
+      </div>
+      <div class="column-two top70">
+        <div class="row top100">
+            <div>
+                <label for="zipcode" class="col col-lg-12 form-label">Zipcode</label>
+            </div>
+            <div>
+                <input id="zipcode" size="30" name="zipcode" [(ngModel)]="zipcode">
+            </div>
+        </div>
+        <div class="row">  
+            <mat-label>Select a Restriction Code</mat-label>
+            <mat-select [(value)]="selectedValue" style="background-color: white; color: black;">
+                <mat-option *ngFor="let option of options" [value]="option.value" style="background-color: white;">
+                {{ option.viewValue }}
+                </mat-option>
+            </mat-select>
+            <br><br>
+            <div style="text-align: right;">
+                <button class="btn btn-primary" type="button" style="margin-right: 5px;"(click)="searchZipCodes()">Search</button>
+            </div>
+            <div *ngIf="zipcodesStatus == 'complete'">
+                <label *ngIf="zipcodes.length == 0" style="background-color: lawngreen;">SHIP IT!</label>
+                <label *ngIf="zipcodes.length != 0" style="background-color: red;">PROHIBITED!</label>
+            </div>
+       </div>
+    </div>
+
+</div>
+

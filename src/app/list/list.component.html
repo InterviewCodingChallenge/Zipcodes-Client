@@ -1,0 +1,64 @@
+<div class="table-container mat-elevation-z8"> 
+
+  <table mat-table [dataSource]="zipcodes" class="mat-elevation-z8" style="height: 400px; overflow-y: auto;">
+
+
+        <!-- Restriction Code column -->
+
+    <ng-container matColumnDef="restrictionCode">
+
+      <th mat-header-cell *matHeaderCellDef> Restriction Code</th>
+
+      <td mat-cell *matCellDef="let zipcode"> {{zipcode.restrictionCode}} </td>
+
+    </ng-container>
+
+    <!-- Low ZipCode column -->
+
+    <ng-container matColumnDef="lowZipcode">
+
+      <th mat-header-cell *matHeaderCellDef> Low ZipCode </th>
+
+      <td mat-cell *matCellDef="let zipcode"> {{zipcode.lowZipCode}} </td>
+
+    </ng-container>
+
+  
+
+    <!-- High ZipCode  Column -->
+
+    <ng-container matColumnDef="highZipcode">
+
+      <th mat-header-cell *matHeaderCellDef> High ZipCode </th>
+
+      <td mat-cell *matCellDef="let zipcode"> {{zipcode.highZipCode}} </td>
+
+    </ng-container>
+
+
+    <!-- buttons Column -->
+
+    <ng-container matColumnDef="actions">
+
+      <th mat-header-cell *matHeaderCellDef>
+        <button (click)="showZipcoderangeCreateDialog()" class="bi bi-plus-lg" style="background-color: transparent; border: transparent"></button>
+        <button (click)="showZipcoderangeDeleteDialog()" class="bi bi-trash" style="background-color: transparent; border: transparent"></button>
+        <button (click)="getZipcoderanges()" class="bi bi-repeat" style="background-color: transparent; border: transparent"></button>
+      </th>
+
+      <td mat-cell *matCellDef="let zipcode">
+
+          <button (click)="deleteZipcodeId(zipcode)" class="bi bi-trash" style="background-color: transparent; border: transparent"></button>
+      </td>
+
+    </ng-container>
+
+
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+  </table>
+
+</div>

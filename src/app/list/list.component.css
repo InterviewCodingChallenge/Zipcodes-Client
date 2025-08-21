@@ -1,0 +1,12 @@
+table {
+  width: 100%; 
+}
+
+.table-container {
+  height: 500px;
+  overflow: auto;
+}
+
+.column-actions {
+  display: table-column;
+}

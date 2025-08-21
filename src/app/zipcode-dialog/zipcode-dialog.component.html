@@ -1,0 +1,42 @@
+<div class="dialog-container">
+    <div class="dialog-content">
+      <div class="col-lg-12">
+          <div class="row">
+            <div class="col-lg-12">
+                <mat-label>Select a Restriction Code</mat-label>
+                <mat-select [(value)]="zipcoderange.restrictionCode" style="background-color: white; color: black;">
+                    <mat-option *ngFor="let option of options" [value]="option.value" style="background-color: white;">
+                    {{ option.viewValue }}
+                    </mat-option>
+                </mat-select>
+            </div>
+          </div>
+          <br>
+          <div class="row">
+            <div>
+                <label for="lowZipCode" class="col col-lg-12 form-label">Low Zipcode</label>
+            </div>
+            <div class="col-lg-12">
+                <input id="lowZipCode" size=50% name="lowZipCode" [(ngModel)]="zipcoderange.lowZipCode">
+            </div>
+          </div>  
+          <div class="row">
+            <div>
+                <label for="highZipCode" class="col col-lg-12 form-label">High Zipcode</label>
+            </div>
+            <div class="col-lg-12">
+                <input id="highZipCode" size=50% name="highZipCode" [(ngModel)]="zipcoderange.highZipCode">
+            </div>
+          </div>
+        </div>
+      </div>
+    <br>
+    <div class="row">
+        <div class="col-lg-12" style="text-align: right;">
+            <button class="btn btn-secondary" type="button" style="margin-right: 5px;" (click)="cancelDialog()">Cancel</button>
+            <button class="btn btn-primary" type="button" style="margin-right: 5px;"(click)="saveDialog(zipcoderange)">Save</button>
+        </div>
+    </div>
+</div>
+
+

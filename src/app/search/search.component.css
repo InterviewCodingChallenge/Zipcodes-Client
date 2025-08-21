@@ -1,0 +1,18 @@
+    .two-column-container {
+      display: flex; /* Enables Flexbox layout */
+      flex-direction: row; /* Arranges items in a row (default) */
+      gap: 20px; /* Optional: Adds space between columns */
+    }
+
+    .column-one {
+    flex: 1; /* Distributes available space equally */
+      /* Or specify fixed widths: */
+      /* flex: 0 0 50%; */ /* For equal width */
+      /* flex: 0 0 300px; */ /* For a fixed width column */
+    }
+    .column-two {
+      flex: 1; /* Distributes available space equally */
+      /* Or specify fixed widths: */
+      /* flex: 0 0 50%; */ /* For equal width */
+      /* flex: 0 0 300px; */ /* For a fixed width column */
+    }
